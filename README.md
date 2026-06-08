@@ -221,6 +221,12 @@ googleworkspace-cli-lab/
 ├── README.md                  ← This file
 ├── .gitignore                 ← Excludes venv, secrets, tokens
 ├── gws-commands-reference.md  ← Quick-reference with placeholder patterns
+├── docs/
+│   └── cursor-agents-skills-evals.md  ← Theory: agents, skills, and evals
+├── skills/
+│   ├── friendly-greeter/SKILL.md      ← Simple greeting skill example
+│   ├── clean-notes/SKILL.md           ← Instruction-based note cleanup skill
+│   └── person-lookup/SKILL.md         ← MCP-powered data warehouse skill
 └── venv/                      ← Python virtual environment (git-ignored)
 ```
 
@@ -231,8 +237,15 @@ googleworkspace-cli-lab/
 - Pipe JSON output through `jq` for filtering: `gws tasks tasklists list --format json | jq '.items[].title'`
 - Use `--page-all` for resources with many items (auto-paginates)
 
+## Workshop Theory
+
+For the theory behind Cursor agents, skills, and skill evals, see:
+
+- [Cursor Agents, Skills & Skill Evals](docs/cursor-agents-skills-evals.md) — Covers agent modes, skill structure, the eval loop, and practical examples
+
 ## References
 
 - [gws CLI GitHub](https://github.com/googleworkspace/cli)
 - [Google Workspace API docs](https://developers.google.com/workspace)
 - [Google Cloud Console](https://console.cloud.google.com/)
+- [agentskills.io](https://agentskills.io) — Open standard for AI agent skills
