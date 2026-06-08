@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# OAuth credentials and tokens (NEVER commit)
+client_secret*.json
+token*.json
+*.pickle
+.config/gws/
+
+# OS
+.DS_Store
